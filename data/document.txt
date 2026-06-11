@@ -1,0 +1,41 @@
+-----------------------------// Specific Information for Permission and Time Slip //------------------------------------------------------------------------------------------------
+{
+  "policy_name": "Time Slip / Permission",
+  "company": "GoodBooks Company",
+  "rules": {
+    "daily_permission_limit": 1,
+    "maximum_hours_per_permission": 2,
+    "monthly_permission_limit": 2
+  }
+},
+{
+"permission Inforamation":"Employees are allowed only one permission per day, up to two hours, with a maximum of two permissions per month."
+},
+-----------------------------// General Information For Leave Request,Leave/Onduty (Daywise),Time Slip,Permission/Onduty (Hourwise)  //------------------------------------------------------------------------------------------------
+{
+  "module": "HRMS / Attendance & Payroll",
+  "feature": "Leave Request",
+  "description": "Allows employees to create, view, and manage leave applications, and enables managers to review and approve leave requests.",
+  "user_guidance": "To apply for leave, navigate to HRMS or Attendance & Payroll > Leave > Leave Request. Select the employee name, choose the leave type, specify the start and end dates, and click Save."
+},
+{
+
+  "module": "ESS",
+  "feature": "Leave/Onduty (Daywise)",
+  "description": "Allows employees to create, view, and manage leave applications, and enables managers to review and approve leave requests.",
+  "user_guidance": "To apply Leave/Onduty (Daywise) , navigate to ESS > Leave/Onduty (Daywise).choose the leave type, specify the start and end dates, and click Save."
+},
+{
+  "module": "HRMS / Attendance & Payroll",
+  "feature": "Time Slip",
+  "description": "Allows employees to create, view, and manage Time Slip applications, and enables managers to review and approve Time Slip requests.",
+  "user_guidance": "To apply Time Slip , navigate to HRMS or Attendance & Payroll > attendance > Time Slip. Select the employee name, choose the Permission type, specify the start and end Time and click Save."
+},
+{
+
+  "module": "ESS",
+  "feature": "Permission/Onduty (Hourwise) ",
+  "description": "Allows employees to create, view, and manage Permission/Onduty applications, and enables managers to review and approve Permission/Onduty requests.",
+  "user_guidance": "To apply Permission/Onduty (Hourwise)  , navigate to ESS > Permission/Onduty (Hourwise) .choose the Permission/Onduty type, specify the start and end Time, and click Save."
+}
+ 
